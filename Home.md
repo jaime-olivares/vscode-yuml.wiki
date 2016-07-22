@@ -2,6 +2,28 @@
 
 The yUML syntax is based on the samples provided in [yuml.me](http://yuml.me). There is not a formal documentation, so this page pretends to centralize the information gathered, plus some proposed extensions for new diagram types.
 
+## Comments and directives
+
+The following extension supports comments and directives out of the original yUML syntax. They are similar to other languages' inline comments, starting with a double slash.
+
+Directives are required for modifying the rendering behavior and shall be placed at the beginning of the file, before any yUML statement. The *type* directive is the unique mandatory one.
+
+This is the list of valid directives:
+
++ **type**: <u>Mandatory</u>, specifies the diagram type.    
+  Valid values: *class, activity, usecase, state*  
+  Example: `// {type:class}`
+
++ **direction**: Optional, specifies the drawing direction for certain diagram types.  
+  Valid values: *leftToRight, rightToLeft, topDown*  
+  Default: `topDown`  
+  Example: `// {direction:leftToRight}`
+
++ **generate**: Optional, indicates if a *.svg* file shall be generated on each save. The image file is saved in the same folder as the .yuml file.  
+  Valid values: *true, false*  
+  Default: `false`  
+  Example: `// {generate:true}`
+
 ## Class diagram
 
 The following constructions were taken from the *yuml.me* page for class diagrams:
@@ -82,4 +104,3 @@ For other diagram types implemented subsequently, the syntax will be determined 
 Colors can be specified as hex values with the form #RRGGBB or with names. The names correspond to the X11 color coding.
 
 The complete list of color names can be found at [Wikipedia](https://en.wikipedia.org/wiki/X11_color_names)
-
