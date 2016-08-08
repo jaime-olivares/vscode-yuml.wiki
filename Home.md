@@ -42,7 +42,7 @@ Full Class    [Customer|Forename;Surname;Email|Save()]
 Color splash  [Customer{bg:orange}]<>1->*[Order{bg:green}]
 ````
 
-**Notes:**
+#### Notes:
 + The `note:` indicator defines note elements that can be associated to other elements with a simple hyphen.
 + The `{bg: xxx}` modifier determines the background color of the element. The color codes are specified in a section below.
 
@@ -66,7 +66,7 @@ Actor Inheritance  [Admin]^[User]
 Notes	           [Admin]-(note: Most privilidged user)
 ````
 
-**Notes:** 
+#### Notes:
 + Unlike the class diagram syntax, the notes shall be surrounded by parenthesis rather than brackets.
 
 ## Activity diagram
@@ -83,7 +83,7 @@ Decisions w/Label  (start)-><d1>logged in->(Show Dashboard)   and   <d1>not logg
 Parallel           (Action 1)->|a|   and   (Action 2)->|a|
 ````
 
-**Notes:**
+#### Notes:
 + `start` and `end` are special labels (case-sensitive).
 + In contrast to the previous diagrams, this diagram syntax accepts concatenation of more than two elements.
 + The labels for decision diamonds and parallel bars are not shown.
@@ -100,15 +100,15 @@ Multiple Assoc.  (start)->(Find Products)->(end)
 Complex case     (Simulator running)[Pause]->(Simulator paused|do/wait)[Unpause]->(Simulator running)
 ````
 
+## Color codes
+
+Colors can be specified as hex values with the form #RRGGBB or with names. The names correspond to the X11 color coding.
+
+The complete list of color names can be found at [Wikipedia](https://en.wikipedia.org/wiki/X11_color_names)
+
 ## Future diagrams
 
 For other diagram types implemented subsequently, the syntax will be determined in the following order:
 + Look if there is a new definition in *yuml.me*.
 + Look for other contributors implementing their own yUML tools.
 + Derive a proposal from previous diagram syntaxes.
-
-## Color codes
-
-Colors can be specified as hex values with the form #RRGGBB or with names. The names correspond to the X11 color coding.
-
-The complete list of color names can be found at [Wikipedia](https://en.wikipedia.org/wiki/X11_color_names)
