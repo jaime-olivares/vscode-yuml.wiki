@@ -46,6 +46,14 @@ Color splash  [Customer{bg:orange}]<>1->*[Order{bg:green}]
 + The `note:` indicator defines note elements that can be associated to other elements with a simple hyphen.
 + The `{bg: xxx}` modifier determines the background color of the element. The color codes are specified in a section below.
 
+### Association classes
+
+A non-standard syntax has been added for supporting association classes. For any class-association-class construct (typically many-to-many), just append another class in the same expression, as:
+
+````
+[Invoice]<*-*>[Products][Invoice Item]
+````
+
 ## Use-case diagram
 
 The following constructions were taken from the *yuml.me* page for use-case diagrams:
