@@ -112,3 +112,7 @@ For other diagram types implemented subsequently, the syntax will be determined 
 + Look if there is a new definition in *yuml.me*.
 + Look for other contributors implementing their own yUML tools.
 + Derive a proposal from previous diagram syntaxes.
+
+## External links
+
++ [yUML design patterns](https://github.com/stillerr/yuml-design-patterns)
