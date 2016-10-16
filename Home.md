@@ -63,7 +63,7 @@ Actor              [Customer]
 <<Extend>>         (Login)<(Forgot Password)
 <<Include>>        (Register)>(Confirm Email)
 Actor Inheritance  [Admin]^[User]
-Notes	           [Admin]-(note: Most privilidged user)
+Note	           [Admin]-(note: Most privilidged user)
 ````
 
 #### Notes:
@@ -98,7 +98,21 @@ Activity         (Find Products)
 Flow	         (start)->(Find Products)
 Multiple Assoc.  (start)->(Find Products)->(end)
 Complex case     (Simulator running)[Pause]->(Simulator paused|do/wait)[Unpause]->(Simulator running)
+Note             (state)-(note: a note here)
 ````
+
+## Deployment diagram
+
+This syntax is not officially defined in *yuml.me*, and is inspired on the class diagram:
+````
+Node           [node1]
+Association    [node1]-[node2]
+Labeled Assoc. [node1]label-[node2]
+Note           [node1]-[note: a note here]
+````
+
+#### Notes:
++ The deployment diagram currently doesn't allow nesting nodes or components
 
 ## Color codes
 
