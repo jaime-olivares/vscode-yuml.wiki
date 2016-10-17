@@ -114,6 +114,19 @@ Note           [node1]-[note: a note here]
 #### Notes:
 + The deployment diagram currently doesn't allow nesting nodes or components
 
+## Package diagram
+
+This syntax is not officially defined in *yuml.me*, and is inspired on the class diagram:
+````
+Package        [package1]
+Association    [package1]->[package2]
+Labeled assoc  [package1]label->[package2]
+Note           [package1]-[note: a note here]
+````
+
+#### Notes:
++ The package diagram currently doesn't allow nesting packages or classes
+
 ## Color codes
 
 Colors can be specified as hex values with the form #RRGGBB or with names. The names correspond to the X11 color coding.
