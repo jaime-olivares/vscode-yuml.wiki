@@ -11,7 +11,7 @@ Directives are required for modifying the rendering behavior and shall be placed
 This is the list of valid directives:
 
 + **type**: <u>Mandatory</u>, specifies the diagram type.    
-  Valid values: *class, activity, usecase, state*  
+  Valid values: *class, activity, usecase, state, deployment, package, sequence*  
   Example: `// {type:class}`
 
 + **direction**: Optional, specifies the drawing direction for certain diagram types.  
@@ -113,6 +113,27 @@ Note           [node1]-[note: a note here]
 
 #### Notes:
 + The deployment diagram currently doesn't allow nesting nodes or components
+
+## Sequence diagram
+
+This syntax is not officially defined in *yuml.me*, and is inspired on the class diagram:
+````
+Object       [Patron]
+Message      [Patron]order food>[Waiter]
+Response     [Waiter]serve wine.>[Patron]
+Note         [Actor]-[note: a note message]
+Asynchronous [Patron]order food>>[Waiter]
+````
+
+#### Notes
+The following syntax is not yet implemented but will soon:
+````
+Open activation box at source   [Source](message>[Dest]
+Open activation box at dest     [Source]message>([Dest]
+Close activation at dest        [Source]message>)[Dest]
+Close activation at source      [Source])message>[Dest]
+Cancel activation box           [Source])X
+````
 
 ## Package diagram
 
